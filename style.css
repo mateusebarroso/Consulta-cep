@@ -1,0 +1,129 @@
+*{
+   margin:0;
+   padding:0;
+   box-sizing:border-box;
+}
+
+h1,h2,h3,h4,h5,h6{
+   font-family:"Ubuntu";
+}
+.form-group{
+
+}
+
+@media screen and (max-width: 384px){
+   body{
+      display: flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      
+      background-color:#f4f6f7;
+      min-height: 100vh;
+   }
+
+   h2{
+      color:#9147ff;
+      margin-bottom:1rem;
+   }
+   main{
+      flex: 1;
+   }
+   #form{
+      
+      margin-top:32px;
+      background-color:white;
+      padding:2rem;
+      border-radius:6px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      animation:jump 1s infinite;
+      
+   }
+
+   .form-group{
+      margin-bottom:1rem;
+   }
+   footer{
+     position: fixed; 
+     bottom:0;
+     width: 100%;
+     text-align: center;
+   }
+}
+label{
+   display:block;
+   font-family:"Ubuntu" ;
+   margin-bottom:0.5rem;
+   
+}
+
+input{
+   
+     all:unset;
+  border: 2px solid #9147ff;
+  border-radius:0.5rem;
+  padding:0.675rem;
+  font-size:0.875rem;
+    
+   
+}
+button{
+   width:100%;
+  border:none;
+  /*background-image:linear-gradient(270deg, #9572fc 0%, #43E7AD 50%, #E2D45C 100%);*/
+  background-color:#9572fc;
+  
+  padding:0.675rem;
+  border-radius:0.5rem;
+  font-weight:thin;
+  font-size:0.9rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  
+ 
+}
+
+input:focus {
+   outline: none;
+   
+}
+.loading{
+   color:#007bff;
+   font-size: 0.8rem;
+   display:none;
+}
+
+@keyframes jump{
+   50%{
+      transform: translateY(-4px);
+   }
+}
+
+
+@media screen and (min-width: 768px){
+   body{
+    background-color:#f4f6f7;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    min-height: 100vh;
+   }
+   #btn{
+      margin-top:32px;
+   
+   }
+   footer{
+      position:fixed;
+      bottom:0;
+      width:100%;
+      text-align:center;
+   }
+}
+.search{
+   background-image: url("search.svg");
+     width: 24px;
+     height: 24px;
+     display:flex;
+
+}
